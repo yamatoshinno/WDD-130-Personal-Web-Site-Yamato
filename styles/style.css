@@ -1,0 +1,16 @@
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#logo {
+    width: 100px;
+}
+#title-img {
+    width: 200px;
+}
+#cabin-img {
+    width: 200px;
+}
+#profile-img {
+    width: 200px;
+}
