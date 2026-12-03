@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+     <div class="page">
+    <header>
+      <div><img src="images/english-conversation-maple-logo.png" alt="logo"></div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="form.html">Apply</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Application</h2>
+
+      <form>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="birthdate">Date of Birth</label>
+            <input type="date" id="birthdate" name="birthdate" />
+          </div>
+
+          <div class="field">
+            <label for="course">Course</label>
+            <select id="course" name="course">
+              <option value="">Select course</option>
+              <option value="Maple Starter Plan">Maple Starter Plan</option>
+              <option value="Autumn Conversation Plan">Autumn Conversation Plan</option>
+              <option value="Canadian Journey Plan">Canadian Journey Plan</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="comments">
+          <label for="comments">Comments / Additional Comments</label>
+          <textarea id="comments" name="comments"></textarea>
+        </div>
+
+        <button type="submit">Submit Button</button>
+      </form>
+    </main>
+
+    <footer>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="form.html">Apply</a>
+      </div>
+
+      <div class="contact">
+        Contact<br />
+        Email : (000)-000-0000<br />
+        Phone : ThisisanEmail@email.com
+      </div>
+
+      <div class="copyright">
+        © Yamato Shinno
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
