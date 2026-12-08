@@ -6,46 +6,51 @@
     <title>Document</title>
     <link rel="stylesheet" href="styles/style.css">
 </head>
-<body>
-     <div class="page">
-    <header>
-      <div><img src="images/english-conversation-maple-logo.png" alt="logo"></div>
 
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="form.html">Apply</a>
-      </nav>
-    </header>
+<body id="form-page">
+
+  <div class="page">
 
     <main>
+      <header>
+        <a href="index.html">
+          <img src="images/maple-logo.png" alt="Maple logo">
+        </a>
+
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="form.html">Apply</a>
+        </nav>
+      </header>
+
       <h2>Application</h2>
 
       <form>
         <div class="form-row">
           <div class="field">
             <label for="name">Name</label>
-            <input type="text" id="name" name="name" />
+            <input type="text" id="name" name="name">
           </div>
 
           <div class="field">
             <label for="email">Email</label>
-            <input type="email" id="email" name="email" />
+            <input type="email" id="email" name="email">
           </div>
         </div>
 
         <div class="form-row">
           <div class="field">
             <label for="birthdate">Date of Birth</label>
-            <input type="date" id="birthdate" name="birthdate" />
+            <input type="date" id="birthdate" name="birthdate">
           </div>
 
           <div class="field">
             <label for="course">Course</label>
             <select id="course" name="course">
               <option value="">Select course</option>
-              <option value="Maple Starter Plan">Maple Starter Plan</option>
-              <option value="Autumn Conversation Plan">Autumn Conversation Plan</option>
-              <option value="Canadian Journey Plan">Canadian Journey Plan</option>
+              <option>Maple Starter Plan</option>
+              <option>Autumn Conversation Plan</option>
+              <option>Canadian Journey Plan</option>
             </select>
           </div>
         </div>
@@ -66,15 +71,18 @@
       </div>
 
       <div class="contact">
-        Contact<br />
-        Email : (000)-000-0000<br />
-        Phone : ThisisanEmail@email.com
+        Contact<br>
+        Email: ThisisanEmail@email.com<br>
+        Phone: (000)-000-0000
       </div>
 
-      <div class="copyright">
-        © Yamato Shinno
+      <div class="footer-right">
+        <img src="images/maple-logo.png" alt="Maple logo">
+        <div>© Yamato Shinno</div>
       </div>
     </footer>
+
   </div>
+
 </body>
 </html>

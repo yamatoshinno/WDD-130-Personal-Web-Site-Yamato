@@ -73,3 +73,172 @@ header {
 #profile-img {
     width: 200px;
 }
+
+/*child page & form*/
+#form-page *,
+#form-page *::before,
+#form-page *::after {
+  box-sizing: border-box;
+}
+
+body#form-page {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  border: 1px solid #222;
+  background: #ffe8a8;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+#form-page .page {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: calc(100vh - 2px);
+  margin: 0;
+  padding: 30px 24px;
+  background: #ffe8a8;
+}
+
+
+
+#form-page main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #99582a;
+}
+
+
+
+#form-page main header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+  padding: 0 0 24px;
+}
+
+#form-page main header img {
+  display: block;
+  width: 45px;
+  height: auto;
+}
+
+#form-page main nav {
+  display: flex;
+  gap: 35px;
+}
+
+#form-page main nav a {
+  color: #222;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+
+
+#form-page h2 {
+  margin: 0 0 20px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #6F1D1B;
+  font-size: 20px;
+}
+
+
+
+#form-page .form-row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 16px;
+}
+
+#form-page .field {
+  flex: 1;
+}
+
+#form-page label {
+  display: block;
+  margin-bottom: 6px;
+  color: #432818;
+  font-size: 15px;
+}
+
+#form-page input,
+#form-page select,
+#form-page textarea {
+  width: 100%;
+  border: 1px solid #222;
+  background: #6F1D1B;
+  font-family: Arial, sans-serif;
+}
+
+#form-page input,
+#form-page select {
+  height: 38px;
+}
+
+#form-page select {
+  font-size: 14px;
+}
+
+#form-page .comments {
+  width: 100%;
+  margin-top: 8px;
+}
+
+#form-page textarea {
+  height: 140px;
+  resize: none;
+}
+
+#form-page button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 7px 14px;
+  border: none;
+  background: #6F1D1B;
+  color: #bb9457;
+  font-size: 14px;
+}
+
+
+
+#form-page footer {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
+  margin: auto auto 0;
+  padding-top: 16px;
+  border-top: 3px solid #ccc;
+  color: #99582a;
+  font-size: 14px;
+}
+
+#form-page footer a {
+  display: block;
+  margin-bottom: 8px;
+  color: #99582a;
+  text-decoration: none;
+}
+
+#form-page .contact {
+  line-height: 18px;
+}
+
+#form-page .footer-right {
+  color: #99582a;
+  font-size: 13px;
+  text-align: right;
+}
+
+#form-page .footer-right img {
+  display: block;
+  width: 45px;
+  height: auto;
+  margin: 0 0 5px auto;
+}
