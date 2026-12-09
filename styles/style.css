@@ -185,6 +185,7 @@ body#form-page {
   padding-bottom: 8px;
   border-bottom: 2px solid #6F1D1B;
   font-size: 20px;
+  font-family: "Vast Shadow", serif;
 }
 #form-page .form-row {
   display: flex;
@@ -206,7 +207,7 @@ body#form-page {
   width: 100%;
   border: 1px solid #222;
   background: #6F1D1B;
-  font-family: Arial, sans-serif;
+  font-family: serif, sans-serif;
 }
 #form-page input,
 #form-page select {
