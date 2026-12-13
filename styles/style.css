@@ -31,6 +31,7 @@ header {
   background-image: url(../images/mountains.jpg);
   width: 500px;
   height: 430px;
+  border-radius: 15px;
   grid-column: 1;
   grid-row: 2/3;
   z-index: -1;
@@ -58,6 +59,7 @@ header {
   background-image: url(../images/log-cabin.jpg);
   width: 400px;
   height: 430px;
+  border-radius: 15px;
   grid-column: 2;
   grid-row: 2;
 
@@ -66,12 +68,19 @@ header {
 }
 #description {
   margin-top: -150px;
-  color: black;
-  font-size: 1.3em;
+  padding: 10px;
+  color: #FFE6A7;
+  text-shadow:
+    -1px -1px 0 black,
+    1px -1px 0 black,
+    -1px 1px 0 black,
+    1px 1px 0 black;
+  font-size: 1.5em;
   text-align: center;
 }
 #profile-img {
   width: 200px;
+  border-radius: 15px;
 }
 
 #about-div {
@@ -85,7 +94,7 @@ header {
   box-shadow: -25px -25px 0px #432818;
 }
 #about-me {
-  height: 200px;
+  height: 275px;
   width: 650px;
   margin-top: 50px;
   display: grid;
@@ -109,23 +118,59 @@ header {
   margin: 50px 0;
 }
 #course-detail h1 {
+  width: 260px;
+  background-color: #6F1D1B;
+  text-align: center;
+  color: white;
   margin-left: 50px;
 }
 #course-detail p {
-  font-size: 2em;
+  background-color: #bb9457;
+  font-size: 1.5em;
   margin: 20px 100px;
+  margin-top: -22px;
 }
 #course-detail a {
   width: 250px;
   height: 50px;
   border-radius: 10px;
-  background-color: red;
+  background-color: #6F1D1B;
   text-align: center;
   font-size: 2em;
   color: white;
   margin: 0 auto;
   margin-top: 30px;
   padding-top: 8px;
+}
+
+#table-div {
+  display: grid;
+  justify-content: center;
+}
+#price-table {
+  width: 1150px;
+  border-collapse: collapse;
+}
+td, th {
+  border: 1px solid black;
+}
+#price-table tr:nth-child(even) {
+  background-color: #bb9457;
+}
+
+footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  font-size: 2em;
+}
+#footer-logo {
+  width: 120px;
+  margin: 8px;
+}
+#copyright {
+  padding: 30px;
+  display: grid;
+  justify-items: right;
 }
 
 /*child page & form*/
